@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f5efe5">
+<meta name="description" content="Celebrate the wedding of Angel Joy & Ashley Roy on December 18, 2026 in San Rafael, Bulacan.">
+<title>Angel Joy & Ashley Roy | December 18, 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#f7f2e9;--paper:#fffdf8;--gold:#b18a50;--gold2:#d5bd91;--ink:#4b4034;--muted:#827565;--line:#e8ddcb}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:"DM Sans",sans-serif;font-weight:300}
+a{color:inherit}.hero{min-height:94vh;display:grid;place-items:center;text-align:center;padding:70px 22px;position:relative;overflow:hidden;background:linear-gradient(135deg,#f7f1e7,#eee2d0)}
+.hero:before,.hero:after{content:"";position:absolute;width:340px;height:340px;border:1px solid #c9ad7b66;border-radius:50%;pointer-events:none}.hero:before{top:-190px;left:-130px}.hero:after{bottom:-220px;right:-100px}
+.hero-inner{max-width:760px;position:relative;z-index:1}.eyebrow{letter-spacing:.28em;text-transform:uppercase;color:var(--gold);font-size:.72rem;font-weight:500}.names{font-family:"Cormorant Garamond",serif;font-size:clamp(4.2rem,12vw,8.5rem);font-weight:400;line-height:.88;margin:28px 0 18px;color:#69543b}.amp{font-style:italic;color:var(--gold)}.hero-sub{font-family:"Cormorant Garamond",serif;font-size:clamp(1.35rem,3vw,2rem);font-style:italic;color:#806e59;margin:20px 0 34px}.date-line{letter-spacing:.2em;font-size:.82rem;color:#6f6252}.ornament{color:var(--gold);font-size:1.3rem;letter-spacing:.4em;margin:25px 0}
+.btn{display:inline-block;background:var(--gold);color:white;text-decoration:none;padding:14px 25px;border-radius:2px;letter-spacing:.12em;text-transform:uppercase;font-size:.72rem;font-weight:500;transition:.2s}.btn:hover{background:#96713e;transform:translateY(-2px)}
+nav{position:sticky;top:0;z-index:5;background:#fffdf8ed;backdrop-filter:blur(10px);border-bottom:1px solid var(--line);display:flex;justify-content:center;gap:clamp(14px,4vw,42px);padding:16px 10px}nav a{text-decoration:none;text-transform:uppercase;letter-spacing:.13em;font-size:.65rem;color:#756650}
+section{padding:82px 22px}.wrap{max-width:920px;margin:auto}.center{text-align:center}.section-kicker{text-transform:uppercase;letter-spacing:.24em;color:var(--gold);font-size:.68rem;font-weight:500}.section-title{font:500 clamp(2.5rem,6vw,4rem)/1 "Cormorant Garamond",serif;color:#70583a;margin:15px 0 22px}.intro{max-width:650px;margin:0 auto;color:var(--muted);line-height:1.9;font-size:.96rem}
+.details{background:var(--paper)}.detail-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:42px}.detail{border:1px solid var(--line);padding:30px 18px;text-align:center;background:#fffefa}.detail .symbol{font-size:1.3rem;color:var(--gold)}.detail h3{font:500 1.8rem "Cormorant Garamond",serif;margin:12px 0 8px}.detail p{font-size:.85rem;line-height:1.7;color:var(--muted);margin:0}
+.countdown{background:#eae0d1;text-align:center}.timer{display:flex;justify-content:center;gap:clamp(15px,5vw,55px);margin-top:30px}.time strong{display:block;font:500 clamp(2.5rem,7vw,4.2rem) "Cormorant Garamond",serif;color:#765b37}.time span{font-size:.65rem;letter-spacing:.18em;text-transform:uppercase;color:#83735f}
+.venue-card{max-width:680px;margin:36px auto 0;padding:34px;border:1px solid var(--gold2);background:#fffdf8}.venue-name{font:500 2rem "Cormorant Garamond",serif;color:#70583a;margin:10px 0}.venue-address{line-height:1.8;color:var(--muted);font-size:.9rem}.venue-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:22px}.btn-outline{display:inline-block;border:1px solid var(--gold);padding:13px 20px;text-decoration:none;color:#896b3f;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase}
+.entourage{background:var(--paper)}
+.entourage-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:36px}
+.entourage-card{background:#fffefa;border:1px solid var(--line);padding:25px 22px;text-align:center}
+.entourage-card h3{font:500 1.55rem "Cormorant Garamond",serif;color:#70583a;margin:0 0 12px}
+.entourage-card h4{font:500 .72rem "DM Sans",sans-serif;letter-spacing:.15em;text-transform:uppercase;color:var(--gold);margin:20px 0 8px}
+.entourage-card p{margin:5px 0;font-size:.88rem;line-height:1.65;color:var(--muted)}
+.entourage-card .meaning{font:italic 1rem "Cormorant Garamond",serif;color:#8a765d;margin:4px 0 12px}
+.gift{background:#eee4d5}
+.gift-panel{max-width:700px;margin:30px auto 0;padding:34px 28px;background:#fffdf8;border:1px solid var(--gold2);text-align:center}
+.gift-panel p{line-height:1.9;color:var(--muted);font-size:.92rem}
+.moments{background:var(--paper)}
+.qr-frame{max-width:360px;margin:32px auto 0;padding:12px;background:#fff;border:1px solid var(--gold2);border-radius:16px;box-shadow:0 8px 24px #6d563018}
+.qr-frame img{display:block;width:100%;height:auto;border-radius:10px}
+.moments-note{font:italic 1.25rem "Cormorant Garamond",serif;color:#806e59;margin-top:18px}
+.footer{padding:45px 20px;text-align:center;background:#e9dfd0}.footer .names-small{font:italic 2.2rem "Cormorant Garamond",serif;color:#765b37}.footer p{font-size:.7rem;letter-spacing:.14em;color:#8a7a66}
+@media(max-width:650px){nav{gap:14px;overflow-x:auto;justify-content:flex-start;padding-left:18px}nav a{white-space:nowrap;font-size:.58rem}.detail-grid{grid-template-columns:1fr}.entourage-grid{grid-template-columns:1fr}.detail{padding:24px}.hero{min-height:88vh}.gift-panel{padding:28px 18px}section{padding:65px 18px}}
+</style>
+</head>
+<body>
+<header class="hero" id="home">
+  <div class="hero-inner">
+    <div class="eyebrow">Together with our families</div>
+    <h1 class="names">Angel Joy <span class="amp">&</span><br>Ashley Roy</h1>
+    <div class="ornament">✦　❧　✦</div>
+    <p class="hero-sub">joyfully invite you to celebrate our wedding</p>
+    <p class="date-line">FRIDAY · DECEMBER 18, 2026</p>
+    <div style="margin-top:34px"><a class="btn" href="#details">Explore the invitation</a></div>
+  </div>
+</header>
+<nav aria-label="Main navigation">
+  <a href="#home">Home</a><a href="#story">A Note</a><a href="#details">The Day</a><a href="#venue">Venue</a><a href="#entourage">Entourage</a><a href="#gifts">Gift Guide</a><a href="#moments">Share the Moments</a>
+</nav>
+<section id="story">
+  <div class="wrap center">
+    <div class="section-kicker">A celebration of love</div>
+    <h2 class="section-title">Two hearts, one beautiful beginning</h2>
+    <p class="intro">With grateful hearts, we invite you to be part of a day filled with love, laughter, and the beginning of our forever. Your presence will make our celebration even more meaningful.</p>
+    <div class="ornament">✦　❧　✦</div>
+    <p class="section-kicker">#aJOYfulROYmance</p>
+  </div>
+</section>
+<section class="details" id="details">
+  <div class="wrap center">
+    <div class="section-kicker">Please save the date</div>
+    <h2 class="section-title">The Wedding Day</h2>
+    <div class="detail-grid">
+      <article class="detail"><div class="symbol">✧</div><h3>When</h3><p>Friday<br>December 18, 2026</p></article>
+      <article class="detail"><div class="symbol">♡</div><h3>Ceremony</h3><p>11:00 in the morning<br>At Paborito Restaurant<br>Please arrive early</p></article>
+      <article class="detail"><div class="symbol">✦</div><h3>Reception</h3><p>Reception to follow<br>At the same venue<br>Until 3:00 PM</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="entourage" id="entourage">
+  <div class="wrap center">
+    <div class="section-kicker">With the love and support of</div>
+    <h2 class="section-title">Our Wedding Entourage</h2>
+    <div class="entourage-grid">
+      <article class="entourage-card">
+        <h3>Parents of the Groom</h3>
+        <p>MYRA M. ORTEGA</p><p>ROY C. ORTEGA</p>
+      </article>
+      <article class="entourage-card">
+        <h3>Parents of the Bride</h3>
+        <p>RIENA D. SARMIENTO</p><p>AGUINALDO A. SARMIENTO</p>
+      </article>
+      <article class="entourage-card" style="grid-column:1/-1">
+        <h3>Principal Sponsors</h3>
+        <h4>Gentlemen</h4>
+        <p>CONG. MARK CHOLO VIOLAGO</p>
+        <p>LUNA DE JESUS JR.</p>
+        <p>ZIEGFRED D. CONSTANTINO</p>
+        <p>MAXIMO B. VALMADRID</p>
+        <p>SIEGFRED S. GAHOL</p>
+        <p>ANTHONY ORTEGA</p>
+        <p>JEFFREY NOLASCO CABANDE</p>
+        <h4>Ladies</h4>
+        <p>SHARINE RECASAS DALISAY</p>
+        <p>JOFELYN GABO MABOQUE</p>
+        <p>KARLA BAUTISTA</p>
+        <p>JULIE ANN VERO BUAN</p>
+        <p>MADELAINE DIMLA</p>
+        <p>GLENDA CONSOLADO CAYABYAB</p>
+        <p>MARJORIE S. GASPAR</p>
+      </article>
+      <article class="entourage-card" style="grid-column:1/-1">
+        <h3>Secondary Sponsors</h3>
+        <h4>Candle</h4>
+        <p class="meaning">To light our path to righteousness</p>
+        <p>JOSHUA G. NERONA</p><p>KZAM ISABELA A. PADAO</p>
+        <h4>Cords</h4>
+        <p class="meaning">To bind us together in unity</p>
+        <p>HAIASI ALEIJAEH KIELLE M. ORTEGA</p><p>JUSTIN GAEBRIEL S. GASPAR</p>
+        <h4>Veil</h4>
+        <p class="meaning">To clothe us in love</p>
+        <p>JOSUA WARRINER</p><p>KRISH MIKAELAH O. DE GUZMAN</p>
+      </article>
+      <article class="entourage-card">
+        <h3>Ring Bearer</h3>
+        <p class="meaning">To carry our symbol of love</p>
+        <p>VANN AIDEN O. CONCEPCION</p>
+      </article>
+      <article class="entourage-card">
+        <h3>Flower Girls</h3>
+        <p class="meaning">To shower our path with flowers</p>
+        <p>FARRAH MYEFANWY M. ORTEGA</p>
+        <p>ROLEINE JOYCE C. ORTEGA</p>
+      </article>
+      <article class="entourage-card">
+        <h3>Coin Bearer</h3>
+        <p class="meaning">To carry our symbol of treasures</p>
+        <p>PRINCE ETHAN ARCEGA</p>
+      </article>
+      <article class="entourage-card">
+        <h3>Bible Bearer</h3>
+        <p class="meaning">To carry our symbol of Faith</p>
+        <p>PRINCE E. ORTEGA</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="countdown">
+  <div class="wrap">
+    <div class="section-kicker">Counting down to forever</div>
+    <h2 class="section-title">The day we say “I do”</h2>
+    <div class="timer" id="timer">
+      <div class="time"><strong id="days">--</strong><span>Days</span></div>
+      <div class="time"><strong id="hours">--</strong><span>Hours</span></div>
+      <div class="time"><strong id="minutes">--</strong><span>Minutes</span></div>
+      <div class="time"><strong id="seconds">--</strong><span>Seconds</span></div>
+    </div>
+  </div>
+</section>
+<section id="venue">
+  <div class="wrap center">
+    <div class="section-kicker">Where to go</div>
+    <h2 class="section-title">Ceremony &amp; Reception Venue</h2>
+    <div class="venue-card">
+      <div class="symbol" style="color:var(--gold)">⌖</div>
+      <div class="venue-name">Paborito Restaurant</div>
+      <p class="venue-address" style="margin:0 0 12px">Both the ceremony and reception will be held here.</p>
+      <div class="venue-address">Bypass Road, Barangay Capihan<br>San Rafael, Bulacan 3008, Philippines</div>
+      <div class="venue-actions">
+        <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Paborito+Restaurant+San+Rafael+Bulacan">Open Google Maps</a>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="gift" id="gifts">
+  <div class="wrap center">
+    <div class="section-kicker">A little note from us</div>
+    <h2 class="section-title">Gift Guide</h2>
+    <div class="gift-panel">
+      <p>Your presence at our wedding is the greatest gift of all. Should you wish to bless us with a gift, a monetary contribution toward our new beginning would be sincerely appreciated.</p>
+      <div class="ornament">♡　✦　♡</div>
+      <p>Thank you for sharing in our joy and for being part of this special chapter of our lives.</p>
+    </div>
+  </div>
+</section>
+<section class="moments" id="moments">
+  <div class="wrap center">
+    <div class="section-kicker">Capture and share the joy</div>
+    <h2 class="section-title">Share the Moments!</h2>
+    <p class="intro">Scan this QR code to upload your photos and videos to our shared album.</p>
+    <div class="qr-frame">
+      <img src="share-the-moments.webp" alt="QR code for uploading wedding photos and videos to our shared album">
+    </div>
+    <p class="moments-note">Thank you for capturing these memories with us! ♡</p>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="names-small">Angel Joy & Ashley Roy</div>
+  <p>DECEMBER 18, 2026 · SAN RAFAEL, BULACAN</p>
+  <p>#aJOYfulROYmance</p>
+</footer>
+<script>
+// Countdown uses Philippine local time (UTC+8), ceremony begins at 11:00 AM.
+const weddingDate = new Date("2026-12-18T11:00:00+08:00").getTime();
+function updateCountdown(){
+  const diff = weddingDate - Date.now();
+  if(diff <= 0){ document.getElementById("timer").innerHTML = '<p class="section-title">Today is the day! ♡</p>'; return; }
+  const vals = {days:Math.floor(diff/86400000),hours:Math.floor(diff%86400000/3600000),minutes:Math.floor(diff%3600000/60000),seconds:Math.floor(diff%60000/1000)};
+  Object.entries(vals).forEach(([k,v])=>document.getElementById(k).textContent=String(v).padStart(2,"0"));
+}
+updateCountdown(); setInterval(updateCountdown,1000);
+
+</script>
+</body>
+</html>
